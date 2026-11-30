@@ -1,0 +1,51 @@
+[gd_scene load_steps=7 format=3 uid="uid://c6501a45m08n3"]
+
+[ext_resource type="Script" path="res://script/pemain/pemain.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://asset/efek/shadow.png" id="2_shadow"]
+[ext_resource type="SpriteFrames" uid="uid://c6r8q025vym1p" path="res://view/pemain/pemain_frames.tres" id="3_frames"]
+[ext_resource type="Script" path="res://script/komponen/kamera_goyang.gd" id="4_kamera"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 6.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_serang"]
+radius = 16.0
+
+[node name="Pemain" type="CharacterBody2D" groups=["pemain"]]
+y_sort_enabled = true
+collision_layer = 2
+collision_mask = 3
+motion_mode = 1
+script = ExtResource("1_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -2)
+shape = SubResource("CircleShape2D_body")
+
+[node name="Visual" type="Node2D" parent="."]
+
+[node name="Shadow" type="Sprite2D" parent="Visual"]
+position = Vector2(0, 0)
+scale = Vector2(1.1, 0.7)
+texture = ExtResource("2_shadow")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Visual"]
+texture_filter = 1
+position = Vector2(0, -26)
+scale = Vector2(0.20, 0.20)
+sprite_frames = ExtResource("3_frames")
+animation = &"idle"
+
+[node name="AreaSerang" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaSerang"]
+shape = SubResource("CircleShape2D_serang")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position_smoothing_enabled = true
+position_smoothing_speed = 7.0
+zoom = Vector2(1.5, 1.5)
+script = ExtResource("4_kamera")

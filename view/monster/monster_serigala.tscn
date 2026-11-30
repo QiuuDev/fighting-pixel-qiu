@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://b7v8x2p4e19wq"]
+
+[ext_resource type="Script" path="res://script/monster/monster_serigala.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://asset/efek/shadow.png" id="2_shadow"]
+[ext_resource type="SpriteFrames" uid="uid://dmkvh5n1c76p8" path="res://view/monster/serigala_frames.tres" id="3_frames"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 8.0
+
+[node name="MonsterSerigala" type="CharacterBody2D" groups=["musuh"]]
+y_sort_enabled = true
+collision_layer = 2
+collision_mask = 3
+motion_mode = 1
+script = ExtResource("1_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -2)
+shape = SubResource("CircleShape2D_body")
+
+[node name="Visual" type="Node2D" parent="."]
+
+[node name="Shadow" type="Sprite2D" parent="Visual"]
+position = Vector2(0, 0)
+scale = Vector2(1.6, 0.9)
+texture = ExtResource("2_shadow")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Visual"]
+texture_filter = 1
+position = Vector2(0, -20)
+scale = Vector2(0.22, 0.22)
+sprite_frames = ExtResource("3_frames")
+animation = &"idle"

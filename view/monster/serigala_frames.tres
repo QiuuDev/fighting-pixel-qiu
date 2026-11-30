@@ -1,0 +1,245 @@
+[gd_resource type="SpriteFrames" load_steps=46 format=3 uid="uid://dmkvh5n1c76p8"]
+
+[ext_resource type="Texture2D" path="res://asset/monster/frames/idle_00.png" id="1_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_00.png" id="2_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_01.png" id="3_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_02.png" id="4_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_03.png" id="5_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_04.png" id="6_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_05.png" id="7_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_00.png" id="8_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_01.png" id="9_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_02.png" id="10_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_03.png" id="11_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_04.png" id="12_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_05.png" id="13_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/telegraph_00.png" id="14_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/telegraph_01.png" id="15_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/terkena_00.png" id="16_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/terkena_01.png" id="17_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/pulih_00.png" id="18_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/pulih_01.png" id="19_res"]
+
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_bawah_00.png" id="20_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_bawah_01.png" id="21_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_bawah_02.png" id="22_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_bawah_03.png" id="23_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_bawah_04.png" id="24_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_bawah_05.png" id="25_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_atas_00.png" id="26_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_atas_01.png" id="27_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_atas_02.png" id="28_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_atas_03.png" id="29_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_atas_04.png" id="30_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/lari_atas_05.png" id="31_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_bawah_00.png" id="32_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_bawah_01.png" id="33_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_bawah_02.png" id="34_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_bawah_03.png" id="35_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_atas_00.png" id="36_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_atas_01.png" id="37_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_atas_02.png" id="38_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/serang_atas_03.png" id="39_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/terkena_bawah_00.png" id="40_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/terkena_bawah_01.png" id="41_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/terkena_bawah_02.png" id="42_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/terkena_atas_00.png" id="43_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/terkena_atas_01.png" id="44_res"]
+[ext_resource type="Texture2D" path="res://asset/monster/frames/terkena_atas_02.png" id="45_res"]
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_res")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_res")
+}],
+"loop": true,
+"name": &"lari",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_res")
+}],
+"loop": false,
+"name": &"serang",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_res")
+}],
+"loop": true,
+"name": &"telegraph",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_res")
+}],
+"loop": false,
+"name": &"terkena",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_res")
+}],
+"loop": false,
+"name": &"pulih",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_res")
+}],
+"loop": true,
+"name": &"lari_bawah",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_res")
+}],
+"loop": true,
+"name": &"lari_atas",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_res")
+}],
+"loop": false,
+"name": &"serang_bawah",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("36_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_res")
+}],
+"loop": false,
+"name": &"serang_atas",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_res")
+}],
+"loop": false,
+"name": &"terkena_bawah",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("43_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_res")
+}],
+"loop": false,
+"name": &"terkena_atas",
+"speed": 10.0
+}]

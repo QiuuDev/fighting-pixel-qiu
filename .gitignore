@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Added for safe GitHub push
+_sumber/
+export_templates/
+*.exe
+*.apk
+*.pck
+*.zip
+.env
+*.keystore
+

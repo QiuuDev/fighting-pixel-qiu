@@ -1,0 +1,512 @@
+[gd_resource type="SpriteFrames" load_steps=106 format=3 uid="uid://c6r8q025vym1p"]
+
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/idle_00.png" id="1_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_bawah_00.png" id="2_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_bawah_01.png" id="3_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_bawah_02.png" id="4_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_bawah_03.png" id="5_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_bawah_04.png" id="6_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_bawah_05.png" id="7_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_bawah_06.png" id="8_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_bawah_07.png" id="9_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_atas_00.png" id="10_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_atas_01.png" id="11_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_atas_02.png" id="12_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_atas_03.png" id="13_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_atas_04.png" id="14_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_atas_05.png" id="15_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_atas_06.png" id="16_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_atas_07.png" id="17_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_kanan_00.png" id="18_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_kanan_01.png" id="19_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_kanan_02.png" id="20_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_kanan_03.png" id="21_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_kanan_04.png" id="22_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_kanan_05.png" id="23_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_kanan_06.png" id="24_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/jalan_kanan_07.png" id="25_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_00.png" id="26_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_01.png" id="27_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_02.png" id="28_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_03.png" id="29_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_04.png" id="30_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_05.png" id="31_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_00.png" id="32_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_01.png" id="33_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_02.png" id="34_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_03.png" id="35_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_04.png" id="36_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_05.png" id="37_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_bawah_00.png" id="38_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_bawah_01.png" id="39_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_bawah_02.png" id="40_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_bawah_03.png" id="41_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_bawah_04.png" id="42_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_bawah_05.png" id="43_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_bawah_06.png" id="44_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_bawah_07.png" id="45_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_atas_00.png" id="46_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_atas_01.png" id="47_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_atas_02.png" id="48_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_atas_03.png" id="49_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_atas_04.png" id="50_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_atas_05.png" id="51_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_atas_06.png" id="52_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/dodge_atas_07.png" id="53_res"]
+
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_00.png" id="54_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_01.png" id="55_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_02.png" id="56_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_03.png" id="57_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_04.png" id="58_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_05.png" id="59_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_00.png" id="60_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_01.png" id="61_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_02.png" id="62_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_03.png" id="63_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_04.png" id="64_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_05.png" id="65_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_06.png" id="66_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_07.png" id="67_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_whirlwind_00.png" id="68_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_whirlwind_01.png" id="69_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_whirlwind_02.png" id="70_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_whirlwind_03.png" id="71_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_whirlwind_04.png" id="72_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_whirlwind_05.png" id="73_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_whirlwind_06.png" id="74_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_whirlwind_07.png" id="75_res"]
+
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_bawah_00.png" id="76_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_bawah_01.png" id="77_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_bawah_02.png" id="78_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_bawah_03.png" id="79_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_bawah_04.png" id="80_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_atas_00.png" id="81_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_atas_01.png" id="82_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_atas_02.png" id="83_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_atas_03.png" id="84_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/serang_atas_04.png" id="85_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_bawah_00.png" id="86_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_bawah_01.png" id="87_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_bawah_02.png" id="88_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_bawah_03.png" id="89_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_atas_00.png" id="90_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_atas_01.png" id="91_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_atas_02.png" id="92_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/tangkis_atas_03.png" id="93_res"]
+
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_bawah_00.png" id="94_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_bawah_01.png" id="95_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_bawah_02.png" id="96_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_bawah_03.png" id="97_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_bawah_04.png" id="98_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_bawah_05.png" id="99_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_atas_00.png" id="100_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_atas_01.png" id="101_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_atas_02.png" id="102_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_atas_03.png" id="103_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_atas_04.png" id="104_res"]
+[ext_resource type="Texture2D" path="res://asset/pemain/frames/skill_kilat_atas_05.png" id="105_res"]
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_res")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_res")
+}],
+"loop": true,
+"name": &"jalan_bawah",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_res")
+}],
+"loop": true,
+"name": &"jalan_atas",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_res")
+}],
+"loop": true,
+"name": &"jalan_kanan",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_res")
+}],
+"loop": false,
+"name": &"serang",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_res")
+}],
+"loop": false,
+"name": &"dodge",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_res")
+}],
+"loop": false,
+"name": &"dodge_bawah",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("46_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_res")
+}],
+"loop": false,
+"name": &"dodge_atas",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("54_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_res")
+}],
+"loop": false,
+"name": &"tangkis",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("60_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_res")
+}],
+"loop": false,
+"name": &"skill_kilat",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("68_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_res")
+}],
+"loop": false,
+"name": &"skill_whirlwind",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("76_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_res")
+}],
+"loop": false,
+"name": &"serang_bawah",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("81_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_res")
+}],
+"loop": false,
+"name": &"serang_atas",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("86_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_res")
+}],
+"loop": false,
+"name": &"tangkis_bawah",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("90_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_res")
+}],
+"loop": false,
+"name": &"tangkis_atas",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("94_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_res")
+}],
+"loop": false,
+"name": &"skill_kilat_bawah",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("100_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_res")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_res")
+}],
+"loop": false,
+"name": &"skill_kilat_atas",
+"speed": 14.0
+}]
